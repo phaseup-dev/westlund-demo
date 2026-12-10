@@ -1,0 +1,2 @@
+- [x] Add a light/dark appearance switch to the header.
+- [x] Keep the full navigation visible while scrolling and verify desktop/mobile behavior.
